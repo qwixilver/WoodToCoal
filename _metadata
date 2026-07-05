@@ -1,0 +1,8 @@
+{
+  "author" : "Ron Hoffecker Jr. / ChatGPT",
+  "description" : "Adds a simple furnace recipe that converts 3 Wooden Logs into 1 Coal.",
+  "friendlyName" : "Wood to Coal",
+  "link" : "",
+  "name" : "woodtocoal",
+  "version" : "1.0.0"
+}
