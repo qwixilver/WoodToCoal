@@ -30,4 +30,4 @@ The first commit preserves the original July 2026 mod files. The recipe and JSON
 
 ## Steam Workshop
 
-The Workshop link will be added once the item is published.
+[Wood to Coal on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866115054)
